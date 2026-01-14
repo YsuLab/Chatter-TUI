@@ -5,6 +5,11 @@ import { createUi } from "./ui/appUi.js";
 
 const state = createState();
 
+// This is a commit made purely to
+// show my dedication to my commit
+// streak
+
+
 // IMPORTANT: use your LAN IP if you want to connect to a remote backend
 // For local: ws://localhost:8080/ws
 const WS_URL = process.env.CHAT_WS_URL || "ws://localhost:8080/ws";
